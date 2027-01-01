@@ -33,8 +33,8 @@ StatisticsDialog::StatisticsDialog(QWidget *parent, QTreeWidget *tree, bool filt
         m_bikeTitles.append( m_pTourTree->topLevelItem( i )->text( 0 ) );
     }
 
-    ui->dateEditFrom->setDate(QDate(QDate::currentDate().year(), 1, 1));
-    ui->dateEditTo->setDateTime( QDateTime::currentDateTime() );
+    ui->dateEditFrom->setDate( QDate(QDate::currentDate().year(), 1, 1) );
+    ui->dateEditTo->setDate( QDate(QDate::currentDate().year(), 12, 31) );
     plotCreate();
 }
 
